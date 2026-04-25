@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "imageapp.Main",
+            "projectName": "ImageProcessorApp_1b5b998d"
+        },
+        {
+            "type": "java",
+            "name": "Run Image App",
+            "request": "launch",
+            "mainClass": "imageapp.Main",
+            "projectName": "ImageProcessorApp_xxxx",
+            "vmArgs": "-Xmx4g -Djava.library.path=\"C:/opencv/build/java/x64\""
+        }
+    ]
+}

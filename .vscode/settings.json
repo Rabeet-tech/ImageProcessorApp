@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "ImageProcessorApp/lib/opencv-4120.jar"
+    ]
+}
